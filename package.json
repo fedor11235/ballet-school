@@ -1,0 +1,12 @@
+{
+  "name": "ballet-school",
+  "version": "1.0.0",
+  "description": "Сайт школы балета «Арабеск» с формой заявки (SMTP mail.ru)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}
